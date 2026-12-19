@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MangaLeaf - NAS・iCloud 対応の iPhone / iPad 向け漫画ビューアー</title>
+  <meta name="description" content="手元の端末・iCloud Drive・自宅の NAS（SMB2/3）に保存された漫画をコピーせずそのまま閲覧。ZIP / CBZ / PDF / 画像フォルダ対応、見開き表示、本棚自動整理、iCloud 読書進捗同期、オフライン保存を備えたプライバシー重視の漫画リーダーです。">
+  <meta name="theme-color" content="#0B8A53">
+  <link rel="canonical" href="https://USERNAME.github.io/MangaLeaf/">
+
+  <!-- Icons -->
+  <link rel="icon" href="./assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/icons/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+
+  <!-- Open Graph / SNS -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="MangaLeaf">
+  <meta property="og:title" content="MangaLeaf - NAS・iCloud 対応の快適漫画ビューアー">
+  <meta property="og:description" content="iCloud Drive や自宅の NAS（SMB2/3）上の漫画をコピーせずそのまま閲覧。ZIP/CBZ/PDF/画像フォルダ対応、見開き表示、本棚自動整理、iCloud 同期対応。">
+  <meta property="og:url" content="https://USERNAME.github.io/MangaLeaf/">
+  <meta property="og:image" content="https://USERNAME.github.io/MangaLeaf/assets/images/ogp-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MangaLeaf - NAS・iCloud 対応の快適漫画ビューアー">
+  <meta name="twitter:description" content="コピー不要で NAS も iCloud もサクサク読める iPhone / iPad 向け漫画リーダー。">
+  <meta name="twitter:image" content="https://USERNAME.github.io/MangaLeaf/assets/images/ogp-card.png">
+
+  <!-- Structured Data for Search Results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MangaLeaf",
+    "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+    "applicationCategory": "BookApplication",
+    "inLanguage": "ja",
+    "description": "手元の端末・iCloud Drive・自宅の NAS（SMB2/3）に保存された漫画をコピーせずそのまま閲覧できる iPhone / iPad 向け漫画ビューアー。",
+    "image": "https://USERNAME.github.io/MangaLeaf/assets/icons/icon-512.png",
+    "screenshot": [
+      "https://USERNAME.github.io/MangaLeaf/assets/appstore/screenshots/iphone-01-reader.png",
+      "https://USERNAME.github.io/MangaLeaf/assets/appstore/screenshots/iphone-02-library.png",
+      "https://USERNAME.github.io/MangaLeaf/assets/appstore/screenshots/ipad-01-spread.png"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "JPY"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="./index.html">
+        <img src="./assets/icons/icon-192.png" alt="MangaLeaf アイコン" width="36" height="36">
+        <span>MangaLeaf</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu-toggle>☰</button>
+      <nav class="nav-links" data-nav-links>
+        <a href="./index.html" aria-current="page">ホーム</a>
+        <a href="#preview">アプリプレビュー</a>
+        <a href="#features">機能一覧</a>
+        <a href="#screenshots">スクリーンショット</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a class="nav-cta" href="./press.html">素材・プレビュー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill-badge">🍃 iPhone / iPad 対応 ・ iOS 17 以降</div>
+          <h1>コピー不要で、<br><span class="gradient-text">NAS も iCloud も</span><br>サクサク読める。</h1>
+          <p class="hero-lead">
+            手元の端末、iCloud Drive、自宅の NAS / PC（SMB2・SMB3）に保存した漫画を、ファイルを複製せずそのまま快適に閲覧できるプライバシー重視の漫画ビューアーです。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download" aria-label="App Store で入手">
+               App Store で入手（準備中）
+            </a>
+            <a class="btn btn-secondary" href="#preview">
+              アプリプレビューを見る
+            </a>
+          </div>
+          <div class="format-pills" aria-label="対応形式">
+            <span class="format-pill">ZIP / CBZ</span>
+            <span class="format-pill">PDF</span>
+            <span class="format-pill">画像フォルダ</span>
+            <span class="format-pill">SMB2 / SMB3 直接接続</span>
+            <span class="format-pill">iCloud 進捗同期</span>
+            <span class="format-pill">データ収集なし</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-visual-frame">
+            <img
+              src="./assets/images/hero-header.png"
+              alt="MangaLeaf の iPad 見開き表示と iPhone ライブラリ画面のプレビュー"
+              data-zoomable
+              width="1600"
+              height="900"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive App Preview -->
+    <section id="preview" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="pill-badge">APP PREVIEW</div>
+          <h2>使うシーンに合わせて体験をチェック</h2>
+          <p>読み込みから見開き閲覧、NAS 接続、片手操作設定、iCloud 同期まで、MangaLeaf の主要画面をインタラクティブに確認できます。</p>
+        </div>
+
+        <div class="preview-showcase">
+          <div class="preview-tabs" role="tablist" aria-label="アプリプレビュー切替">
+            <button
+              class="preview-tab is-active"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-preview-tab
+              data-src="./assets/images/screens/iphone-01-reader.jpg"
+              data-full="./assets/appstore/screenshots/iphone-01-reader.png"
+              data-alt="コピー不要・高速リーダー画面"
+            >
+              <span class="preview-tab-step">SCENE 01</span>
+              <strong>コピー不要でサクサク読めるリーダー</strong>
+              <span>Liquid Glass HUD・右開き/左開き・ピンチ最大 4.0 倍ズーム・しおりワンタップ追加に対応。</span>
+            </button>
+
+            <button
+              class="preview-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-preview-tab
+              data-src="./assets/images/screens/iphone-02-library.jpg"
+              data-full="./assets/appstore/screenshots/iphone-02-library.png"
+              data-alt="本棚・シリーズ自動整理画面"
+            >
+              <span class="preview-tab-step">SCENE 02</span>
+              <strong>フォルダ登録でシリーズ自動整理</strong>
+              <span>サブフォルダや巻数表記からシリーズを自動認識。自然順ソート・検索・各種フィルタを搭載。</span>
+            </button>
+
+            <button
+              class="preview-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-preview-tab
+              data-src="./assets/images/screens/iphone-03-smb.jpg"
+              data-full="./assets/appstore/screenshots/iphone-03-smb.png"
+              data-alt="SMB2/3 ネットワークドライブ接続画面"
+            >
+              <span class="preview-tab-step">SCENE 03</span>
+              <strong>NAS / PC へ直接 SMB2・SMB3 接続</strong>
+              <span>Bonjour 自動検出＆Keychain 認証。ZIP / CBZ は必要ページだけをバイトレンジ高速読み込み。</span>
+            </button>
+
+            <button
+              class="preview-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-preview-tab
+              data-src="./assets/images/screens/iphone-04-settings.jpg"
+              data-full="./assets/appstore/screenshots/iphone-04-settings.png"
+              data-alt="片手操作・背景テーマ・見開き設定画面"
+            >
+              <span class="preview-tab-step">SCENE 04</span>
+              <strong>片手操作も見開きも自在にカスタマイズ</strong>
+              <span>右手・左手片手タッププリセット、表紙 1P ズレ補正、4 種の背景テーマ、画面向きロック。</span>
+            </button>
+
+            <button
+              class="preview-tab"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-preview-tab
+              data-src="./assets/images/screens/iphone-05-sync-offline.jpg"
+              data-full="./assets/appstore/screenshots/iphone-05-sync-offline.png"
+              data-alt="iCloud 進捗同期＆オフライン保存管理画面"
+            >
+              <span class="preview-tab-step">SCENE 05</span>
+              <strong>iCloud 読書進捗同期 &amp; オフライン保存</strong>
+              <span>最終ページ・しおり・お気に入りを複数端末で同期。必要な作品だけ端末内へキャッシュ可能。</span>
+            </button>
+          </div>
+
+          <div class="preview-stage">
+            <div class="preview-image-wrap">
+              <img
+                src="./assets/images/screens/iphone-01-reader.jpg"
+                data-lightbox-src="./assets/appstore/screenshots/iphone-01-reader.png"
+                alt="コピー不要・高速リーダー画面"
+                data-preview-image
+              >
+            </div>
+            <div class="preview-controls">
+              <button class="preview-play-btn" type="button" data-preview-play>▶ プレビュー自動再生</button>
+              <span data-preview-status>1 / 5</span>
+              <span>・ タップで拡大表示</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="pill-badge">FEATURES</div>
+          <h2>毎日の漫画読書を快適にする 6 つの特長</h2>
+          <p>ストレージ容量を圧迫せず、ネットワーク越しでも軽快に読める設計を徹底しています。</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-icon">📂</div>
+            <h3>参照のみ保持・Open In Place</h3>
+            <p>「ファイル」アプリ（ローカル / iCloud Drive / 外部ストレージ）から元ファイルをコピーせずそのまま参照。直接起動にも対応します。</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>直接 SMB2 / SMB3 接続</h3>
+            <p>Bonjour 自動検出で LAN 内の NAS や PC を素早く登録。ZIP / CBZ は全体をダウンロードせず閲覧ページのみバイトレンジ取得します。</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📖</div>
+            <h3>見開き表示 &amp; 表紙ズレ補正</h3>
+            <p>横画面での自動見開き表示、作品ごとの「表紙を単ページ表示（1P ズレ補正）」、ノド間隔・余白・4 種の背景テーマを細かく調整できます。</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">👆</div>
+            <h3>片手タップ &amp; 4 倍ピンチズーム</h3>
+            <p>右手片手・左手片手・標準 3 分割のタップ領域プリセットを搭載。ピンチズーム（1.0x〜4.0x）＆ダブルタップ拡大（2.5x）に対応します。</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">📚</div>
+            <h3>本棚スキャン &amp; シリーズ整理</h3>
+            <p>ローカルや SMB の親フォルダを本棚登録してサブ階層をスキャン。巻数からシリーズ名を自動推定し、しおりメモや検索で即座に見つかります。</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">☁️</div>
+            <h3>iCloud 同期 &amp; オフライン保存</h3>
+            <p>CloudKit Private DB で最終ページ・既読・お気に入り・しおりを同期。外出先用に選んだ作品だけをオフライン保存（バックアップ除外）できます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery -->
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="pill-badge">SCREENSHOTS</div>
+          <h2>iPhone でも、iPad でも美しく。</h2>
+          <p>片手操作に最適化した iPhone と、迫力の見開き表示を楽しめる iPad の両方に対応しています。</p>
+          <div class="device-switcher" role="tablist" aria-label="デバイス切替">
+            <button class="device-btn is-active" type="button" data-device-target="iphone">iPhone（5 枚）</button>
+            <button class="device-btn" type="button" data-device-target="ipad">iPad（2 枚）</button>
+          </div>
+        </div>
+
+        <div class="screenshots-row" data-device-panel="iphone">
+          <figure class="shot-card">
+            <img src="./assets/images/screens/iphone-01-reader.jpg" data-lightbox-src="./assets/appstore/screenshots/iphone-01-reader.png" alt="iPhone リーダー画面">
+            <figcaption class="shot-caption"><strong>01. リーダー</strong><span>Liquid Glass HUD</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./assets/images/screens/iphone-02-library.jpg" data-lightbox-src="./assets/appstore/screenshots/iphone-02-library.png" alt="iPhone ライブラリ画面">
+            <figcaption class="shot-caption"><strong>02. ライブラリ</strong><span>シリーズ自動整理</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./assets/images/screens/iphone-03-smb.jpg" data-lightbox-src="./assets/appstore/screenshots/iphone-03-smb.png" alt="iPhone SMB ネットワーク画面">
+            <figcaption class="shot-caption"><strong>03. SMB 接続</strong><span>Bonjour 自動検出</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./assets/images/screens/iphone-04-settings.jpg" data-lightbox-src="./assets/appstore/screenshots/iphone-04-settings.png" alt="iPhone リーダー設定画面">
+            <figcaption class="shot-caption"><strong>04. リーダー設定</strong><span>片手タップ領域図</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./assets/images/screens/iphone-05-sync-offline.jpg" data-lightbox-src="./assets/appstore/screenshots/iphone-05-sync-offline.png" alt="iPhone iCloud 同期・オフライン設定画面">
+            <figcaption class="shot-caption"><strong>05. 同期・保存</strong><span>iCloud &amp; キャッシュ</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="screenshots-row is-ipad hidden" data-device-panel="ipad">
+          <figure class="shot-card">
+            <img src="./assets/images/screens/ipad-01-spread.jpg" data-lightbox-src="./assets/appstore/screenshots/ipad-01-spread.png" alt="iPad 見開き表示画面">
+            <figcaption class="shot-caption"><strong>01. iPad 見開き表示</strong><span>横画面自動見開き・表紙 1P ズレ補正</span></figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="./assets/images/screens/ipad-02-library.jpg" data-lightbox-src="./assets/appstore/screenshots/ipad-02-library.png" alt="iPad 本棚ライブラリ画面">
+            <figcaption class="shot-caption"><strong>02. iPad 本棚管理</strong><span>アダプティブグリッド・マルチ本棚</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Highlight -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <h2>トラッキングゼロ。あなたの本棚はあなただけのもの。</h2>
+            <p>
+              MangaLeaf は広告 SDK や解析ツールを一切使用せず、個人情報や閲覧履歴を開発者サーバーへ収集しません。SMB パスワードは Keychain で保護され、iCloud 同期もあなた専用の CloudKit プライベートデータベースのみを利用します。
+            </p>
+          </div>
+          <div class="privacy-banner-actions">
+            <a class="btn btn-white" href="./privacy.html">プライバシーポリシーを読む</a>
+            <a class="btn btn-secondary" style="background: rgba(255,255,255,0.14); color:#fff; border-color: rgba(255,255,255,0.35);" href="./support.html">使い方・サポート（FAQ）</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="./assets/icons/favicon-32.png" alt="" width="24" height="24" style="border-radius:6px;">
+        <span>&copy; 2026 Kensaku Hoshi ・ MangaLeaf</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./press.html">App Store 素材・プレビュー</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="画像拡大表示">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="閉じる">✕</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

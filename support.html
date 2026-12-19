@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>サポート・FAQ | MangaLeaf</title>
+  <meta name="description" content="MangaLeaf の使い方、対応フォーマット、SMB（NAS / PC）接続手順、よくある質問（FAQ）、お問い合わせ方法、オープンソースライセンス情報をご案内します。">
+  <meta name="theme-color" content="#0B8A53">
+  <link rel="canonical" href="https://USERNAME.github.io/MangaLeaf/support.html">
+
+  <link rel="icon" href="./assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MangaLeaf">
+  <meta property="og:title" content="サポート・FAQ | MangaLeaf">
+  <meta property="og:description" content="MangaLeaf の使い方・SMB 接続手順・対応形式・よくある質問・お問い合わせ案内。">
+  <meta property="og:image" content="https://USERNAME.github.io/MangaLeaf/assets/images/ogp-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="./index.html">
+        <img src="./assets/icons/icon-192.png" alt="MangaLeaf アイコン" width="36" height="36">
+        <span>MangaLeaf</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu-toggle>☰</button>
+      <nav class="nav-links" data-nav-links>
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html" aria-current="page">サポート</a>
+        <a href="./privacy.html">プライバシー</a>
+        <a class="nav-cta" href="./press.html">素材・プレビュー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="pill-badge">SUPPORT &amp; FAQ</div>
+        <h1>MangaLeaf サポート</h1>
+        <p>アプリの始め方、NAS / PC への SMB 接続手順、対応フォーマット、よくある質問（FAQ）、お問い合わせ窓口をまとめています。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Quick Start -->
+        <article class="prose-card">
+          <h2>1. クイックスタート</h2>
+          <h3>① 端末内・iCloud Drive の漫画を開く</h3>
+          <ol>
+            <li><strong>「ライブラリ」</strong>タブ右上の <strong>「＋」</strong> ボタンをタップします。</li>
+            <li>「ファイル・フォルダを開く」から、PDF / ZIP / CBZ ファイル、または画像が入ったフォルダを選択します。</li>
+            <li>元ファイルはコピーされず参照のみが登録され、すぐにリーダーで読み始められます。iOS の「ファイル」アプリから「MangaLeaf で開く」ことも可能です。</li>
+          </ol>
+
+          <h3>② NAS / PC（SMB2・SMB3）に接続する</h3>
+          <ol>
+            <li><strong>「ネットワーク」</strong>タブ右上の <strong>「＋」</strong> ボタンからサーバーを追加します。</li>
+            <li>同一 Wi-Fi 上の NAS や Mac は <strong>Bonjour 自動検出</strong>に表示されるため、ワンタップでホスト名を入力できます（<code>smb://192.168.1.10/manga</code> や <code>\\192.168.1.10\manga</code> の形式でもそのまま入力可能）。</li>
+            <li>必要に応じてユーザー名・パスワード（Keychain に安全保存）・SMB3 暗号化を設定し、<strong>「接続テスト」</strong>で疎通確認してから保存します。</li>
+            <li>共有フォルダを開き、ZIP / CBZ / PDF / 画像フォルダをタップするとそのまま閲覧できます。</li>
+          </ol>
+
+          <h3>③ フォルダを「本棚」として登録する</h3>
+          <p>
+            親フォルダを本棚登録すると、配下のサブフォルダや巻数ファイル名を自動スキャンしてシリーズごとに整理されます。再スキャンを行っても、既存の読書進捗・お気に入り・しおり・オフラインキャッシュは維持されます。
+          </p>
+        </article>
+
+        <!-- Supported Formats -->
+        <article class="prose-card">
+          <h2>2. 対応フォーマット・動作環境</h2>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>形式</th>
+                  <th>対応拡張子</th>
+                  <th>読み込み方式・特長</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>ZIP / CBZ</strong></td>
+                  <td><code>.zip</code>, <code>.cbz</code></td>
+                  <td>ZIP64・UTF-8 / Shift-JIS 対応。ローカル・SMB ともに全体展開せず必要ページのみランダムリード＆オンデマンド解凍（Store / Deflate）。※暗号化 ZIP は非対応</td>
+                </tr>
+                <tr>
+                  <td><strong>PDF</strong></td>
+                  <td><code>.pdf</code></td>
+                  <td>PDFKit により高精細レンダリング（ローカル・SMB 両対応）。SMB 上の PDF は一時キャッシュに展開し閲覧終了時に自動削除。</td>
+                </tr>
+                <tr>
+                  <td><strong>画像フォルダ</strong></td>
+                  <td><code>.jpg</code>, <code>.jpeg</code>, <code>.png</code>, <code>.webp</code>, <code>.heic</code>, <code>.heif</code>, <code>.gif</code>, <code>.bmp</code>, <code>.tif</code>, <code>.tiff</code></td>
+                  <td>自然順ソート（例: <code>1.jpg</code> → <code>2.jpg</code> → <code>10.jpg</code>）。隠しファイルや <code>__MACOSX</code> を自動除外。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin-top:14px;"><strong>動作環境:</strong> iOS 17.0 以降 / iPadOS 17.0 以降（Liquid Glass デザインは iOS / iPadOS 26 以降で自動適用）</p>
+        </article>
+
+        <!-- FAQ -->
+        <article class="prose-card">
+          <h2>3. よくある質問（FAQ）</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Q. 漫画ファイルを読み込むと iPhone / iPad の容量が増えますか？</summary>
+              <div class="faq-body">
+                いいえ。MangaLeaf は原則として元ファイルをコピーせず、ローカル/iCloud Drive は参照ブックマーク、SMB はサーバーパスのみを保存します。オフラインで読みたい作品だけを明示的に「オフライン保存」した場合のみ端末内に保存され、設定画面からいつでも容量確認・削除できます。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Q. 見開き表示で左右のページが 1 ページずれてしまいます。</summary>
+              <div class="faq-body">
+                リーダー画面の中央をタップして HUD を表示し、上部バーの<strong>「表紙 1P ズレ補正」</strong>ボタン（またはリーダー設定内の「表紙を単ページ表示」）を切り替えてください。設定は作品単位で保存されます。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Q. LAN 上の NAS が Bonjour で見つからない／SMB 接続に失敗します。</summary>
+              <div class="faq-body">
+                <ul>
+                  <li>iOS の「設定」&gt;「プライバシーとセキュリティ」&gt;「ローカルネットワーク」で <strong>MangaLeaf がオン</strong>になっているかご確認ください。</li>
+                  <li>サーバー側で <strong>SMB2 または SMB3</strong> が有効になっていることをご確認ください（SMBv1 は非対応です）。</li>
+                  <li>ホスト名で接続できない場合は、NAS のローカル IP アドレス（例: <code>192.168.1.10</code>）を直接入力し、「SMB3 暗号化」のオン／オフを切り替えて接続テストをお試しください。</li>
+                </ul>
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Q. iCloud 同期を有効にすると、漫画ファイル本体も iCloud 容量を消費しますか？</summary>
+              <div class="faq-body">
+                いいえ。iCloud（CloudKit）で同期されるのは「最終ページ・既読状態・お気に入り・しおり・読み方向・表紙ズレ補正」の軽量なメタデータのみです。漫画ファイル本体はアップロードされません。
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>Q. 「ファイルが見つかりません（参照切れ）」と表示されました。</summary>
+              <div class="faq-body">
+                元のファイルを別フォルダへ移動したりファイル名を変更した場合に発生します。エラー画面の<strong>「ファイルを再選択」</strong>から移動後のファイルを選び直すと、これまでの読書進捗・しおり・お気に入りを保ったまま再リンクできます。
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- Contact -->
+        <article class="prose-card">
+          <h2>4. お問い合わせ・不具合報告</h2>
+          <p>
+            不具合のご報告や機能のご要望は、GitHub Issues またはメールよりご連絡ください。ご報告の際は、ご利用の端末・OS バージョン・再現手順を添えていただけるとスムーズに対応できます。
+          </p>
+          <ul>
+            <li><strong>GitHub Issues:</strong> <a href="https://github.com/USERNAME/MangaLeaf/issues" target="_blank" rel="noopener noreferrer">https://github.com/USERNAME/MangaLeaf/issues</a></li>
+            <li><strong>サポートメール:</strong> <a href="mailto:support@example.com">support@example.com</a>（※公開前にご自身のメールアドレスへ差し替えてください）</li>
+          </ul>
+        </article>
+
+        <!-- Open Source Licenses -->
+        <article class="prose-card">
+          <h2>5. オープンソースライセンス表記</h2>
+          <p>本アプリは、SMB2/SMB3 クライアント機能のために以下のオープンソースソフトウェアを利用しています。</p>
+          <ul>
+            <li>
+              <strong>AMSMB2</strong>（MIT License）<br>
+              <a href="https://github.com/amosavian/AMSMB2" target="_blank" rel="noopener noreferrer">https://github.com/amosavian/AMSMB2</a>
+            </li>
+            <li>
+              <strong>libsmb2</strong>（GNU Lesser General Public License v2.1 / LGPL v2.1）<br>
+              <a href="https://github.com/sahlberg/libsmb2" target="_blank" rel="noopener noreferrer">https://github.com/sahlberg/libsmb2</a><br>
+              本アプリは <code>AMSMB2</code>（<code>libsmb2</code> を含む）を動的フレームワークとしてリンクしています。
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="./assets/icons/favicon-32.png" alt="" width="24" height="24" style="border-radius:6px;">
+        <span>&copy; 2026 Kensaku Hoshi ・ MangaLeaf</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./press.html">App Store 素材・プレビュー</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

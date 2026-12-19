@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー | MangaLeaf</title>
+  <meta name="description" content="漫画ビューアーアプリ MangaLeaf のプライバシーポリシー（日本語 / English）。データ収集なし、端末内保存、Keychain、CloudKit プライベートデータベース、ローカルネットワーク権限の取り扱いについて明記しています。">
+  <meta name="theme-color" content="#0B8A53">
+  <link rel="canonical" href="https://USERNAME.github.io/MangaLeaf/privacy.html">
+
+  <link rel="icon" href="./assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/icons/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MangaLeaf">
+  <meta property="og:title" content="プライバシーポリシー | MangaLeaf">
+  <meta property="og:description" content="MangaLeaf は広告・トラッキング・個人データ収集を一切行いません。">
+  <meta property="og:image" content="https://USERNAME.github.io/MangaLeaf/assets/images/ogp-card.png">
+
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="./index.html">
+        <img src="./assets/icons/icon-192.png" alt="MangaLeaf アイコン" width="36" height="36">
+        <span>MangaLeaf</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" data-menu-toggle>☰</button>
+      <nav class="nav-links" data-nav-links>
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html" aria-current="page">プライバシー</a>
+        <a class="nav-cta" href="./press.html">素材・プレビュー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="pill-badge">PRIVACY POLICY</div>
+        <h1>プライバシーポリシー</h1>
+        <p>MangaLeaf はユーザーのプライバシーを最優先に設計されています。最終更新日: 2026年12月19日</p>
+        <div class="lang-toggle" role="tablist" aria-label="表示言語">
+          <button class="lang-btn is-active" type="button" data-lang-target="ja">日本語</button>
+          <button class="lang-btn" type="button" data-lang-target="en">English</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Japanese Version -->
+        <div data-lang-panel="ja">
+          <article class="prose-card">
+            <h2>1. 基本方針（データ収集を行いません）</h2>
+            <p>
+              MangaLeaf（以下「本アプリ」）は、ユーザーの個人情報、閲覧した作品・ファイル内容、利用履歴、診断情報などを開発者または第三者のサーバーへ送信・収集しません。
+            </p>
+            <p>
+              また、本アプリは広告配信 SDK、行動解析（アナリティクス）SDK、およびクロスアプリトラッキング機能を一切含んでいません。
+            </p>
+          </article>
+
+          <article class="prose-card">
+            <h2>2. 端末内および iCloud に保存されるデータ</h2>
+            <p>本アプリが機能提供のために保存するデータは以下の通りであり、いずれも開発者が閲覧・取得することはありません。</p>
+            <ul>
+              <li>
+                <strong>端末内ストレージ（SwiftData / UserDefaults）:</strong>
+                最近開いた作品の履歴、Security-Scoped Bookmark（参照情報）、登録済み本棚フォルダ、SMB サーバーの接続先情報（ホスト名・共有名・ユーザー名等）、お気に入り、しおりメモ、リーダー表示設定、およびユーザーが明示的に保存したオフラインキャッシュ（iCloud バックアップ対象外）。
+              </li>
+              <li>
+                <strong>システムキーチェーン（Keychain）:</strong>
+                SMB ネットワークドライブ接続用のパスワードは、OS 標準のキーチェーンに暗号化して安全に保存されます。
+              </li>
+              <li>
+                <strong>iCloud（Apple CloudKit プライベートデータベース）:</strong>
+                ユーザーが設定画面で「iCloud で読書進捗を同期」を有効にした場合のみ、最終閲覧ページ・既読状態・お気に入り・しおり・読み方向・表紙ズレ補正設定をユーザー自身の Apple ID に紐づく CloudKit プライベートデータベースへ同期します。漫画ファイル本体や端末固有のパス情報はアップロードされません。
+              </li>
+            </ul>
+          </article>
+
+          <article class="prose-card">
+            <h2>3. 端末のアクセス権限の利用目的</h2>
+            <ul>
+              <li>
+                <strong>ファイルおよびフォルダへのアクセス:</strong>
+                ユーザーが明示的に選択したファイル・フォルダ（ローカル / iCloud Drive / 外部ストレージ）を読み込むためにのみ使用します。
+              </li>
+              <li>
+                <strong>ローカルネットワークおよび Bonjour（<code>_smb._tcp</code>）:</strong>
+                同一ネットワーク（LAN）上のユーザー所有の SMB サーバー（NAS / Mac / PC）を検索・接続し、漫画ファイルを読み込む目的でのみ使用します。
+              </li>
+            </ul>
+          </article>
+
+          <article class="prose-card">
+            <h2>4. 第三者への提供・改定・お問い合わせ</h2>
+            <p>
+              本アプリはユーザーデータを収集しないため、第三者へのデータ提供や販売を行うことはありません。本ポリシーの内容は法令やアプリ機能の更新に応じて改定される場合があり、改定後は本ページにて速やかに公開します。
+            </p>
+            <p>
+              本ポリシーに関するお問い合わせは、<a href="./support.html">サポートページ</a>または <code>support@example.com</code> までご連絡ください。
+            </p>
+          </article>
+        </div>
+
+        <!-- English Version -->
+        <div class="hidden" data-lang-panel="en">
+          <article class="prose-card">
+            <h2>1. No Data Collection</h2>
+            <p>
+              MangaLeaf ("the App") does not collect, transmit, or share any personal information, reading history, file contents, or usage analytics to the developer or any third-party servers.
+            </p>
+            <p>
+              The App contains no third-party advertising SDKs, analytics frameworks, or tracking technologies (<code>NSPrivacyTracking = false</code>).
+            </p>
+          </article>
+
+          <article class="prose-card">
+            <h2>2. Data Stored Locally and in Your Private iCloud</h2>
+            <p>All app data remains strictly under the user's control and cannot be accessed by the developer:</p>
+            <ul>
+              <li>
+                <strong>On-Device Storage (SwiftData / UserDefaults):</strong>
+                Reading history, security-scoped file bookmarks, bookshelf folder configurations, SMB server connection metadata (host, share, username), favorites, page bookmarks/notes, reader preferences, and user-initiated offline caches (excluded from iCloud backups).
+              </li>
+              <li>
+                <strong>Apple Keychain:</strong>
+                Passwords for SMB network drives are stored exclusively in the system Keychain on your device.
+              </li>
+              <li>
+                <strong>iCloud (CloudKit Private Database):</strong>
+                Only when you explicitly enable "iCloud Reading Progress Sync" in settings, lightweight reading metadata (last page, read status, favorites, bookmarks, reading direction, and spread cover offset) is synced via your private Apple CloudKit database. Manga files themselves and device-specific paths are never uploaded.
+              </li>
+            </ul>
+          </article>
+
+          <article class="prose-card">
+            <h2>3. Device Permissions</h2>
+            <ul>
+              <li>
+                <strong>Files &amp; Folders:</strong>
+                Used strictly to read files and folders explicitly selected by you via the Files app or system document picker.
+              </li>
+              <li>
+                <strong>Local Network &amp; Bonjour (<code>_smb._tcp</code>):</strong>
+                Used solely to discover and connect to user-owned SMB2/SMB3 file servers (NAS / Mac / PC) on your local Wi-Fi network.
+              </li>
+            </ul>
+          </article>
+
+          <article class="prose-card">
+            <h2>4. Contact</h2>
+            <p>
+              If you have any questions about this Privacy Policy, please visit the <a href="./support.html">Support page</a> or contact <code>support@example.com</code>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <img src="./assets/icons/favicon-32.png" alt="" width="24" height="24" style="border-radius:6px;">
+        <span>&copy; 2026 Kensaku Hoshi ・ MangaLeaf</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">ホーム</a>
+        <a href="./support.html">サポート</a>
+        <a href="./privacy.html">プライバシーポリシー</a>
+        <a href="./press.html">App Store 素材・プレビュー</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
