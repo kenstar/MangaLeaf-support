@@ -1,25 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#035B44"/>
-      <stop offset="55%" stop-color="#119B52"/>
-      <stop offset="100%" stop-color="#6ECB3C"/>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#DFF5E6"/>
+      <stop offset="100%" stop-color="#C1E8CE"/>
+    </radialGradient>
+    <linearGradient id="book" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6DD67A"/>
+      <stop offset="100%" stop-color="#43B45C"/>
     </linearGradient>
-    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#012E22" flood-opacity="0.32"/>
-    </filter>
   </defs>
+  <!-- Pastel mint rounded background -->
   <rect width="128" height="128" rx="28" fill="url(#bg)"/>
-  <g filter="url(#shadow)" fill="#FFFFFF">
-    <!-- Left open manga page -->
-    <path d="M24 34c0-2.2 1.8-4 4-4 14 0 26 4.2 34 11v48c-8-5.4-19-8.5-34-8.5-2.2 0-4-1.8-4-4V34zm8 4.6v33.2c10.4.6 18.8 2.8 24 6.1V44.7c-5.4-3.7-13.5-5.7-24-6.1z"/>
-    <!-- Manga panel accents inside left page -->
-    <rect x="35" y="43" width="16" height="9" rx="1.5" fill="#119B52" opacity="0.28"/>
-    <rect x="35" y="55" width="16" height="4" rx="1.5" fill="#119B52" opacity="0.28"/>
-    <rect x="35" y="62" width="11" height="9" rx="1.5" fill="#119B52" opacity="0.28"/>
-    <!-- Right leaf merged with turning page -->
-    <path d="M62 88c1.5-22 14-42 35-58 6 19 2 44-16 55-7.4 4.5-13.5 5.4-17.8 5.2l-3.6 11.4c-.7 2.2-3 3.4-5.2 2.7-2.2-.7-3.4-3-2.7-5.2L62 88z"/>
-    <!-- Leaf vein cutout -->
-    <path d="M67 84c6-13 15-25 25-35" fill="none" stroke="#119B52" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Twin sprout (Futaba) on top-right of head -->
+  <g stroke="#2F4736" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M74 34 L77 27" fill="none"/>
+    <path d="M76 28 C70 26, 68 18, 72 15 C76 14, 79 21, 76 28 Z" fill="#6FD678"/>
+    <path d="M77 28 C82 22, 90 22, 91 26 C90 31, 83 32, 77 28 Z" fill="#6FD678"/>
   </g>
+
+  <!-- Cute round white character head -->
+  <path d="M36 62 C36 42, 49 30, 64 30 C79 30, 92 42, 92 62 L92 72 L36 72 Z" fill="#FFFFFF" stroke="#2F4736" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Simple dot eyes & gentle smile -->
+  <circle cx="54" cy="54" r="3.4" fill="#2F4736"/>
+  <circle cx="74" cy="54" r="3.4" fill="#2F4736"/>
+  <path d="M60 58.5 Q64 63 68 58.5" fill="none" stroke="#2F4736" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Open book pages top edge -->
+  <path d="M29 61 C42 61, 56 64, 64 71 C72 64, 86 61, 99 61 L96 68 L64 74 L32 68 Z" fill="#FFF9EA" stroke="#2F4736" stroke-width="3.6" stroke-linejoin="round"/>
+
+  <!-- Open green book cover -->
+  <path d="M28 62 L59 71 L59 107 L29 98 Z" fill="url(#book)" stroke="#2F4736" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 62 L69 71 L69 107 L99 98 Z" fill="url(#book)" stroke="#2F4736" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Spine -->
+  <path d="M59 71 L69 71 L69 107 C66 109, 62 109, 59 107 Z" fill="#46B85E" stroke="#2F4736" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Cream cover panel on right page -->
+  <path d="M75 74 L93 69 L93 93 L75 99 Z" fill="#FFF9EA" stroke="#2F4736" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- Two cute little round white hands -->
+  <ellipse cx="27" cy="82" rx="6.5" ry="7.5" fill="#FFFFFF" stroke="#2F4736" stroke-width="3.8"/>
+  <ellipse cx="101" cy="82" rx="6.5" ry="7.5" fill="#FFFFFF" stroke="#2F4736" stroke-width="3.8"/>
 </svg>
